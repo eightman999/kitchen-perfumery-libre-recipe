@@ -1,13 +1,7 @@
 import os
 from pathlib import Path
 
-TEXT = (
-    "Libre-inspired perfume, 10ml: perfumer's alcohol 7g, lavender oil 0.6g, "
-    "mandarin oil 0.4g, blackcurrant accord 0.2g, petitgrain 0.2g, "
-    "orange blossom 0.4g, jasmine 0.3g, musk accord 0.4g, vanilla 0.3g, "
-    "cedarwood 0.2g. Mix oils, add alcohol, shake, macerate 2 weeks dark. "
-    "Patch test 24h first."
-)
+TEXT = "Inspired-by Libre perfume (not the original), 10ml: perfumer's alcohol 7.0g; top: lavender 0.6g, mandarin 0.4g, blackcurrant accord 0.2g, petitgrain 0.2g; heart: orange blossom 0.4g, jasmine 0.3g, lavender 0.1g; base: musk accord 0.4g, vanilla 0.3g, cedarwood 0.2g. Steps: blend the oils in glass, add the alcohol, cap and shake. Macerate 14 days in a cool dark place, shaking daily, then rest 2 days. Safety: patch test on the inner elbow for 24 hours first; avoid broken skin, eyes and flames."
 
 
 def main() -> None:
